@@ -1,0 +1,32 @@
+[
+  {
+    "numOne": 1.0,
+    "numTwo": 2.0,
+    "operator": "+",
+    "result": 3.0
+  },
+  {
+    "numOne": 10.0,
+    "numTwo": 4.0,
+    "operator": "/",
+    "result": 2.5
+  },
+  {
+    "numOne": 5.0,
+    "numTwo": 3.0,
+    "operator": "*",
+    "result": 15.0
+  },
+  {
+    "numOne": 9.0,
+    "numTwo": 2.0,
+    "operator": "-",
+    "result": 7.0
+  },
+  {
+    "numOne": 8.0,
+    "numTwo": 0.0,
+    "operator": "/",
+    "result": NaN
+  }
+]
